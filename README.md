@@ -4,7 +4,7 @@ A Python tool for tracking office supplies, built one stage at a time as I learn
 
 ## Status
 
-Planning. No application code yet. Each stage below is marked complete only when it works and has been checked.
+Public learning roadmap. No application code yet: the code arrives stage by stage, and each stage is marked complete only when it works and has been checked.
 
 ## Why this project
 
